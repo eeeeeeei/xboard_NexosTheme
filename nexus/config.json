@@ -1,0 +1,17 @@
+{
+  "name": "Nexus",
+  "description": "Nexus 用户面板  by：eeeeeeei",
+  "version": "1.0.6",
+  "images": [],
+  "configs": [
+    {"field_name":"color_mode","label":"显示模式","field_type":"select","select_options":{"dark":"暗黑模式","light":"明亮模式"},"default_value":"dark"},
+    {"field_name":"background_image_url","label":"全局背景图直链","field_type":"input","placeholder":"https://cdn.example.com/background.webp（留空不使用）","default_value":""},
+    {"field_name":"surface_opacity","label":"页面组件背景不透明度（不含弹窗和移动导航，0–100）","field_type":"input","placeholder":"0 全透明，100 不透明；留空自动，有图 82%","default_value":""},
+    {"field_name":"accent","label":"主色（暗黑模式）","field_type":"input","placeholder":"#c5fb78","default_value":"#c5fb78"},
+    {"field_name":"ambient","label":"环境渐变色（暗黑模式）","field_type":"input","placeholder":"#173725","default_value":"#173725"},
+    {"field_name":"pink","label":"告警色（暗黑模式）","field_type":"input","placeholder":"#f6a4c7","default_value":"#f6a4c7"},
+    {"field_name":"yellow","label":"待处理色（暗黑模式）","field_type":"input","placeholder":"#f5d684","default_value":"#f5d684"},
+    {"field_name":"purple","label":"辅助色（暗黑模式）","field_type":"input","placeholder":"#bdacf8","default_value":"#bdacf8"},
+    {"field_name":"custom_html","label":"站点自定义 HTML（仅管理员）","field_type":"textarea","default_value":""}
+  ]
+}
