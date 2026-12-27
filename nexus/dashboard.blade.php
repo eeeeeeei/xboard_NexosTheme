@@ -7,8 +7,8 @@
     <meta name="description" content="{{ $description }}">
     <title>{{ $title }}</title>
     @if($logo)<link rel="icon" href="{{ $logo }}">@endif
-    <script type="module" crossorigin src="/theme/{{ $theme }}/assets/nexus-DMzuc2la.js"></script>
-    <link rel="stylesheet" crossorigin href="/theme/{{ $theme }}/assets/index-B9uoT7eu.css">
+    <script type="module" crossorigin src="/theme/{{ $theme }}/assets/nexus-liRLkusi.js"></script>
+    <link rel="stylesheet" crossorigin href="/theme/{{ $theme }}/assets/index-BT49oUJo.css">
 </head>
 <body>
     <div id="app"></div>

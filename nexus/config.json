@@ -1,7 +1,7 @@
 {
   "name": "Nexus",
-  "description": "Nexus 用户面板  by：eeeeeeei",
-  "version": "1.0.6",
+  "description": "Nexus · 用户面板  by:eeeeeeei",
+  "version": "1.0.11",
   "images": [],
   "configs": [
     {"field_name":"color_mode","label":"显示模式","field_type":"select","select_options":{"dark":"暗黑模式","light":"明亮模式"},"default_value":"dark"},
@@ -12,6 +12,7 @@
     {"field_name":"pink","label":"告警色（暗黑模式）","field_type":"input","placeholder":"#f6a4c7","default_value":"#f6a4c7"},
     {"field_name":"yellow","label":"待处理色（暗黑模式）","field_type":"input","placeholder":"#f5d684","default_value":"#f5d684"},
     {"field_name":"purple","label":"辅助色（暗黑模式）","field_type":"input","placeholder":"#bdacf8","default_value":"#bdacf8"},
+    {"field_name":"telegram_bot_username","label":"Telegram 绑定机器人用户名（非 Token）","field_type":"input","placeholder":"@YourSiteBot（留空则自动查询）","default_value":""},
     {"field_name":"custom_html","label":"站点自定义 HTML（仅管理员）","field_type":"textarea","default_value":""}
   ]
 }
